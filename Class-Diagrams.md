@@ -1,6 +1,7 @@
 # Class Diagrams
 
 ## Soil-Core-Files Class Diagram
+![image](https://github.com/yannij/Soil/assets/12106900/75ecbfdb-ed81-4bd1-aa36-6b68a6301573)
 
 ## puml
 ### Soil-Core-Files Class Diagram
