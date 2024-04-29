@@ -1,5 +1,6 @@
 ```
 @startuml
+Title: Soil
 
 map aSoilControlFile {
  currentDatabaseVersion => 0
@@ -34,7 +35,7 @@ map aSoilSetup {
 }
 
 map aSoil {
- path => "/abc"
+ path => "/abc" asFileReference
  semaphore => aSemaphore
  serializerClass => SoilSerializer class
  materializerClass => SoilMaterializer class
